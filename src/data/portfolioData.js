@@ -1,10 +1,3 @@
-/**
- * CENTRALIZED PORTFOLIO DATA
- * --------------------------
- * Edit this single file to update your personal info, photo, resume,
- * education records, skills, projects, certifications, learning journey,
- * and learning topics without touching component code.
- */
 
 export const personalInfo = {
   name: 'B V Sinchana',
