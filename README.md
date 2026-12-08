@@ -32,3 +32,5 @@ C, Python, Java, HTML, CSS, JavaScript, React, Node.js, Express.js, MySQL, Postg
 npm install
 npm run dev
 ```
+## Live Demo
+https://bvsinchana-portfolio.netlify.app
