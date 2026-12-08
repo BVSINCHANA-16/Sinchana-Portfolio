@@ -62,7 +62,7 @@ export default function CertificationCard({ cert }) {
           ) : (
             <span className="placeholder-link-badge" title={cert.verificationPlaceholder}>
               <FileCheck2 size={14} />
-              Verification Link (Editable)
+              Verification Link
             </span>
           )}
         </div>

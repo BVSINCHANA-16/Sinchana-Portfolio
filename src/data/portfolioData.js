@@ -59,7 +59,7 @@ export const aboutMeData = {
     { label: 'Exploring AI Tools', icon: 'sparkles' },
     { label: 'Clean UI & Aesthetic Design', icon: 'palette' },
     { label: 'Continuous Tech Learning', icon: 'book' },
-    { label: 'Creative Thinking & Journaling (Editable)', icon: 'pen' },
+    { label: 'Creative Thinking & Journaling', icon: 'pen' },
   ],
 };
 
