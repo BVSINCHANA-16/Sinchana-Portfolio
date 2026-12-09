@@ -8,14 +8,14 @@ This portfolio includes my About, Academic Journey, Skills, Projects, Certificat
 
 ## Skills
 
-C, Python, Java, HTML, CSS, JavaScript, React, Node.js, Express.js, MySQL, PostgreSQL, Git, and GitHub.
+C, Python, Java, HTML, CSS, JavaScript, React, Node.js, Express.js, MySQL, PostgreSQL, Git, GitHub, Visual Studio Code, and Eclipse IDE.
 
 ## Projects
 
-- [AI Learning Buddy](https://github.com/BVSINCHANA-16/AI-learning-buddy)
-- [FoodieHub](https://github.com/BVSINCHANA-16/Sinchu-s-Yum-Spot)
-- [RYMEC Quiz Challenge Portal](https://github.com/BVSINCHANA-16/QUIZ-CHALLENGE)
-- [AI Resume Builder](https://github.com/BVSINCHANA-16/AI-RESUME-BUILDER)
+- [AI Learning Buddy](https://github.com/BVSINCHANA-16/AI-learning-buddy) · [Live Website](https://sinchana-ai-buddy.streamlit.app/)
+- [FoodieHub](https://github.com/BVSINCHANA-16/Sinchu-s-Yum-Spot) · [Live Website](https://sinchu-yumspot.netlify.app)
+- [RYMEC Quiz Challenge Portal](https://github.com/BVSINCHANA-16/QUIZ-CHALLENGE) · [Live Website](https://quizchallengewebsite.netlify.app/)
+- [AI Resume Builder](https://github.com/BVSINCHANA-16/AI-RESUME-BUILDER) · [Live Website](https://BVSINCHANA-16.github.io/AI-RESUME-BUILDER/)
 
 ## Certifications
 

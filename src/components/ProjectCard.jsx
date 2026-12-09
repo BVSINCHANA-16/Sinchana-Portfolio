@@ -1,5 +1,5 @@
 import React from 'react';
-import { FolderGit2, Github } from 'lucide-react';
+import { ExternalLink, FolderGit2, Github } from 'lucide-react';
 
 export default function ProjectCard({ project }) {
   return (
@@ -32,6 +32,17 @@ export default function ProjectCard({ project }) {
             <Github size={15} />
             GitHub Repo
           </a>
+          {project.demoUrl && (
+            <a
+              href={project.demoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-secondary btn-sm"
+            >
+              <ExternalLink size={15} />
+              Live Website
+            </a>
+          )}
         </div>
       </div>
     </article>

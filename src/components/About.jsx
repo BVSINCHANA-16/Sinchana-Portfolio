@@ -21,14 +21,32 @@ export default function About() {
         <SectionHeader
           eyebrow="About Me"
           title="Getting to Know Me"
-          subtitle="My academic journey, curiosity for technology, and what inspires me as an engineering student."
+          subtitle="My academic foundation, technical experience, and current focus in computer science and software development."
         />
 
         <div ref={ref} className={`about-grid reveal ${isVisible ? 'visible' : ''}`}>
           <article className="card about-story">
             <h3>{aboutMeData.heading}</h3>
             {aboutMeData.paragraphs.map((paragraph, index) => (
-              <p key={index}>{paragraph}</p>
+              <p key={index}>
+                {Array.isArray(paragraph)
+                  ? paragraph.map((part, partIndex) =>
+                      typeof part === 'string' ? (
+                        part
+                      ) : (
+                        <a
+                          key={partIndex}
+                          className="institution-link"
+                          href={part.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          {part.text}
+                        </a>
+                      )
+                    )
+                  : paragraph}
+              </p>
             ))}
           </article>
 
@@ -37,7 +55,19 @@ export default function About() {
               {aboutMeData.quickFacts.map((fact) => (
                 <div key={fact.label} className="fact-box">
                   <div className="fact-label">{fact.label}</div>
-                  <div className="fact-value">{fact.value}</div>
+                  {fact.href ? (
+                    <a
+                      className="fact-value institution-link"
+                      href={fact.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title={fact.title}
+                    >
+                      {fact.value}
+                    </a>
+                  ) : (
+                    <div className="fact-value">{fact.value}</div>
+                  )}
                 </div>
               ))}
             </div>

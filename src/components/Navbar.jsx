@@ -39,7 +39,7 @@ export default function Navbar({ theme, onToggleTheme }) {
   const handleLinkClick = () => {
     setMobileOpen(false);
   };
-
+  const activeSectionLabel = NAV_ITEMS.find((item) => item.href === `#${activeId}`)?.label ?? 'Home';
   return (
     <header className="navbar">
       <div className="container navbar-inner">
@@ -61,6 +61,11 @@ export default function Navbar({ theme, onToggleTheme }) {
             ))}
           </ul>
         </nav>
+
+        <div className="mobile-section-indicator" aria-label={`Current section: ${activeSectionLabel}`}>
+          <span className="mobile-section-dot" aria-hidden="true" />
+          <strong>{activeSectionLabel}</strong>
+        </div>
 
         <div className="nav-actions">
           <button

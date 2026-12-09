@@ -14,7 +14,7 @@ export default function Footer() {
             {personalInfo.name}
           </strong>
           <p style={{ fontSize: '0.86rem', color: 'var(--text-muted)', marginTop: '0.2rem' }}>
-            {personalInfo.role} • {personalInfo.collegeShort} • Class of {personalInfo.graduationYear}
+            CSE | VTU | RYMEC
           </p>
         </div>
 

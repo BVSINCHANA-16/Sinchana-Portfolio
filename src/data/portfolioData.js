@@ -5,7 +5,8 @@ export const personalInfo = {
   initials: 'BVS',
   role: 'Computer Science Engineering Student',
   college: 'Rao Bahadur Y Mahabaleswarappa Engineering College',
-  collegeShort: 'RYMEC, Ballari',
+  collegeUrl: 'https://rymec.edu.in/',
+  universityUrl: 'https://vtu.ac.in/en/',
   location: 'Ballari, Karnataka, India',
   stateCountry: 'Karnataka, India',
   graduationYear: '2029',
@@ -19,7 +20,7 @@ export const personalInfo = {
     'Creative Thinker',
   ],
   introduction:
-    "I'm a Computer Science Engineering student passionate about programming, web development and artificial intelligence. I enjoy learning new technologies, building projects and turning ideas into practical solutions. I'm continuously exploring, experimenting and improving my technical skills.",
+    "I'm a Computer Science Engineering student passionate about Programming, Full Stack Web Development and Artificial Intelligence. I enjoy learning Emerging Technologies, building projects and turning ideas into practical solutions. I'm continuously exploring, experimenting and improving my technical skills.",
   // Place your photo inside `public/images/profile.jpg` and set this to './images/profile.jpg'
   // Leave empty ("") to show the interactive student photo placeholder & preview uploader
   profileImage: '',
@@ -33,22 +34,29 @@ export const personalInfo = {
 };
 
 export const aboutMeData = {
-  heading: 'A little about who I am & how I learn',
+  heading: 'Academic & Technical Profile',
   paragraphs: [
-    "I'm currently a 3rd Semester Computer Science and Engineering student at Rao Bahadur Y Mahabaleswarappa Engineering College, Ballari, part of the graduating class of 2029. Starting college opened up a whole new world of computing for me, and I love being in an environment where curiosity turns into real code.",
-    'My programming journey began with foundational languages like C and Python, alongside exploring Unix, Operating Systems, and Internet of Things (IoT) fundamentals. Learning how software interacts with systems helped me build a strong base before moving into Java, Object-Oriented Programming, and modern Web Development.',
-    "Right now, I'm especially excited about web development and artificial intelligence—two areas where creativity and problem-solving come together. Whether I'm designing responsive web interfaces or experimenting with AI-powered student tools, I enjoy breaking down unfamiliar concepts and turning ideas into working projects.",
-    'Looking ahead, my goal is to grow into a versatile software developer who builds thoughtful, accessible applications while continuing to strengthen my problem-solving foundations in Data Structures, Algorithms, and AI/ML.',
+    [
+      'I am pursuing a Bachelor of Engineering in Computer Science and Engineering at ',
+      { text: 'Rao Bahadur Y Mahabaleswarappa Engineering College (RYMEC)', href: personalInfo.collegeUrl },
+      ', affiliated with ',
+      { text: 'Visvesvaraya Technological University (VTU)', href: personalInfo.universityUrl },
+      '. I am currently in my third semester and expect to graduate in 2029.',
+    ],
+    'My academic foundation includes C, Python, Java, object-oriented programming, operating systems, Unix, and Internet of Things fundamentals. I am developing web application skills across HTML, CSS, JavaScript, React, Node.js, Express.js, and relational databases.',
+    'I put these skills into practice through projects including responsive web applications, an interactive quiz portal, and AI-focused learning tools. Working on these projects has helped me connect programming concepts with user needs, while building experience with Git and GitHub.',
+    'I am currently deepening my knowledge of Advanced Java, including collections, multithreading, and JDBC. My next learning goals are Data Structures and Algorithms and AI/ML, as I continue strengthening my software development and problem-solving skills.',
   ],
   quickFacts: [
-    { label: 'Degree', value: 'B.E. in CSE' },
+    { label: 'Degree', value: 'B.E. in Computer Science and Engineering' },
+    { label: 'University', value: 'Visvesvaraya Technological University', href: personalInfo.universityUrl },
     { label: 'Semester', value: '3rd Semester' },
     { label: 'Class Of', value: '2029' },
     { label: 'Location', value: 'Ballari, Karnataka' },
   ],
   // Edit or add your personal hobbies and interests here
   hobbiesAndInterests: [
-    { label: 'Building Web Mini-Projects', icon: 'code' },
+    { label: 'Building Web Full Stack Projects', icon: 'code' },
     { label: 'Exploring AI Tools', icon: 'sparkles' },
     { label: 'Continuous Tech Learning', icon: 'book' },
     { label: 'Creative Thinking & Journaling', icon: 'pen' },
@@ -70,6 +78,7 @@ export const educationData = {
       status: 'Currently Pursuing • 3rd Semester',
       degree: 'Bachelor of Engineering (B.E.) in Computer Science & Engineering',
       institution: 'Rao Bahadur Y Mahabaleswarappa Engineering College (RYMEC)',
+      institutionUrl: personalInfo.collegeUrl,
       location: 'Ballari, Karnataka, India',
       highlights: [
         'Current CGPA through 2nd Semester: 9.525 / 10',
@@ -82,6 +91,7 @@ export const educationData = {
       status: 'Upcoming Milestones',
       degree: 'Core CS Specialization',
       institution: 'Rao Bahadur Y Mahabaleswarappa Engineering College',
+      institutionUrl: personalInfo.collegeUrl,
       location: 'Ballari, Karnataka',
       highlights: [
         'Focusing on Data Structures & Algorithms, Advanced Java, DBMS, and AI/ML foundations.',
@@ -167,6 +177,7 @@ export const skillCategories = [
       { name: 'Git', tag: 'Version Control', iconKey: 'gitbranch' },
       { name: 'GitHub', tag: 'Code Hosting & Collab', iconKey: 'github' },
       { name: 'Visual Studio Code', tag: 'Primary Code Editor', iconKey: 'vscode' },
+      { name: 'Eclipse IDE', tag: 'Java Development Environment', iconKey: 'code' },
     ],
   },
 ];
@@ -179,6 +190,7 @@ export const projectsData = [
       'An AI-powered learning assistant designed to help students understand concepts and improve their learning experience.',
     technologies: ['Python', 'AI / LLM Concepts', 'Streamlit', 'Web UI'],
     githubUrl: 'https://github.com/BVSINCHANA-16/AI-learning-buddy',
+    demoUrl: 'https://sinchana-ai-buddy.streamlit.app/',
   },
   {
     id: 'foodiehub',
@@ -187,6 +199,7 @@ export const projectsData = [
       'A responsive food ordering website featuring categorized food menus and an interactive user interface.',
     technologies: ['HTML', 'CSS', 'JavaScript', 'Responsive Design'],
     githubUrl: 'https://github.com/BVSINCHANA-16/Sinchu-s-Yum-Spot',
+    demoUrl: 'https://sinchu-yumspot.netlify.app',
   },
   {
     id: 'rymec-quiz-portal',
@@ -195,6 +208,7 @@ export const projectsData = [
       'An interactive quiz website with questions, score tracking and results.',
     technologies: ['HTML', 'CSS', 'JavaScript', 'Interactive Quiz Logic'],
     githubUrl: 'https://github.com/BVSINCHANA-16/QUIZ-CHALLENGE',
+    demoUrl: 'https://quizchallengewebsite.netlify.app/',
   },
   {
     id: 'ai-resume-builder',
@@ -203,6 +217,7 @@ export const projectsData = [
       'A project focused on helping users create professional resumes using AI.',
     technologies: ['HTML', 'CSS', 'JavaScript', 'AI Integration'],
     githubUrl: 'https://github.com/BVSINCHANA-16/AI-RESUME-BUILDER',
+    demoUrl: 'https://BVSINCHANA-16.github.io/AI-RESUME-BUILDER/',
   },
 ];
 

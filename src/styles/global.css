@@ -135,6 +135,16 @@ a {
   text-decoration: none;
 }
 
+.institution-link {
+  text-decoration: underline;
+  text-decoration-color: var(--accent-lavender);
+  text-underline-offset: 3px;
+}
+
+.institution-link:hover {
+  color: var(--accent-lavender);
+}
+
 img {
   max-width: 100%;
   display: block;
@@ -351,6 +361,10 @@ button {
   list-style: none;
 }
 
+.mobile-section-indicator {
+  display: none;
+}
+
 .nav-link {
   padding: 0.45rem 0.78rem;
   border-radius: var(--radius-pill);
@@ -429,6 +443,42 @@ button {
 .mobile-drawer a.active {
   background: var(--accent-lavender-soft);
   color: var(--accent-lavender);
+}
+
+@media (max-width: 1023px) {
+  .mobile-section-indicator {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    min-width: 0;
+    padding: 0.38rem 0.65rem;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-pill);
+    background: var(--accent-lavender-soft);
+    color: var(--accent-lavender);
+    font-size: 0.76rem;
+    white-space: nowrap;
+  }
+
+  .mobile-section-dot {
+    width: 0.42rem;
+    height: 0.42rem;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    background: var(--accent-lavender);
+  }
+
+  .mobile-section-indicator strong {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+@media (max-width: 420px) {
+  .mobile-section-indicator {
+    padding-inline: 0.55rem;
+  }
 }
 
 @media (min-width: 1024px) {
@@ -1075,7 +1125,8 @@ button {
 
 .project-links {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: flex-start;
   gap: 0.65rem;
   padding-top: 0.4rem;
 }

@@ -1,6 +1,6 @@
 import React from 'react';
 import { GraduationCap, MapPin } from 'lucide-react';
-import { educationData } from '../data/portfolioData';
+import { educationData, personalInfo } from '../data/portfolioData';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import SectionHeader from './SectionHeader';
 
@@ -14,7 +14,15 @@ export default function Education() {
         <SectionHeader
           eyebrow="Education"
           title="Academic Journey"
-          subtitle="Building strong Computer Science fundamentals at Rao Bahadur Y Mahabaleswarappa Engineering College, Ballari."
+          subtitle={
+            <>
+              Building strong Computer Science fundamentals at{' '}
+              <a className="institution-link" href={personalInfo.collegeUrl} target="_blank" rel="noopener noreferrer">
+                Rao Bahadur Y Mahabaleswarappa Engineering College
+              </a>
+              , Ballari.
+            </>
+          }
         />
 
         <div ref={ref} className={`education-layout reveal ${isVisible ? 'visible' : ''}`}>
@@ -61,7 +69,11 @@ export default function Education() {
                     <span className="timeline-status">{item.status}</span>
                   </div>
                   <h3>{item.degree}</h3>
-                  <p className="timeline-school">{item.institution}</p>
+                  <p className="timeline-school">
+                    <a className="institution-link" href={item.institutionUrl} target="_blank" rel="noopener noreferrer">
+                      {item.institution}
+                    </a>
+                  </p>
                   <p className="timeline-location">
                     <MapPin size={14} />
                     <span>{item.location}</span>
